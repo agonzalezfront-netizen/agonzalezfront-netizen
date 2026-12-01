@@ -23,3 +23,5 @@ Find me at [LinkedIn](https://www.linkedin.com/in/agonzalez-front), [Behance](ht
 ---
 
 **ES.** Senior Product Designer con 8 años en fintech, ecommerce y SaaS. Trabajo agentic-first con Claude Code y MCP servers. Cómodo construyendo de punta a punta: diseño, frontend e infra. Productos vivos: Pulsed (pulsed.cl) y los proyectos personales de arriba.
+
+Portfolio: https://agonzalez.viciusstudio.cl
